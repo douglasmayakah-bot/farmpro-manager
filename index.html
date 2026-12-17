@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14532d"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css"><title>FarmPro Manager</title>
+</head>
+<body>
+<div id="login" class="login-wrap">
+  <section class="login-card">
+    <div class="brand-mark">FP</div><p class="eyebrow">SMART FARM MANAGEMENT</p>
+    <h1>FarmPro Manager</h1><p class="muted">Manage your chicken and meat goat farm.</p>
+    <form id="loginForm">
+      <label>Username<input id="username" autocomplete="username" required></label>
+      <label>Password<input id="password" type="password" autocomplete="current-password" required></label>
+      <label class="check"><input id="showPassword" type="checkbox"> Show password</label>
+      <label class="check"><input id="remember" type="checkbox"> Remember this device</label>
+      <button class="primary" type="submit">Sign in</button>
+      <p id="loginError" class="error" role="alert"></p>
+    </form>
+    <p class="tiny">Use the administrator login you created in Phase 1.</p>
+  </section>
+</div>
+<div id="app" class="app hidden">
+  <aside class="sidebar">
+    <div class="side-brand"><span class="brand-mark small">FP</span><div><b>FarmPro</b><small>MANAGER</small></div></div>
+    <nav>
+      <button class="nav active" data-view="dashboard">▦ <span>Dashboard</span></button>
+      <button class="nav" data-view="chickens">🐔 <span>Chickens</span></button>
+      <button class="nav" data-view="goats">🐐 <span>Meat goats</span></button>
+      <button class="nav" data-view="eggs">🥚 <span>Egg production</span></button>
+      <button class="nav" data-view="health">♡ <span>Animal health</span></button>
+      <button class="nav" data-view="breeding">🐐 <span>Goat breeding</span></button>
+      <button class="nav" data-view="feed">▤ <span>Feed & stock</span></button>
+      <button class="nav" data-view="finance">₵ <span>Sales & Finance</span></button>
+      <button class="nav" data-view="reports">▥ <span>Reports</span></button>
+    </nav>
+    <button id="logout" class="logout">↪ Sign out</button>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><p class="eyebrow">FARM OVERVIEW</p><h2 id="pageTitle">Dashboard</h2></div><div class="user-pill">Administrator</div></header>
+    <section id="content"></section>
+    <footer>FarmPro Manager <span>•</span> Installable edition <span>•</span> Records stay on this device</footer>
+  </main>
+</div>
+<script src="app.js?v=phase9-egg-production1"></script>
+</body></html>
