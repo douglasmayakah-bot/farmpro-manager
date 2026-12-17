@@ -10,15 +10,30 @@
   <section class="login-card">
     <div class="brand-mark">FP</div><p class="eyebrow">SMART FARM MANAGEMENT</p>
     <h1>FarmPro Manager</h1><p class="muted">Manage your chicken and meat goat farm.</p>
-    <form id="loginForm">
-      <label>Username<input id="username" autocomplete="username" required></label>
-      <label>Password<input id="password" type="password" autocomplete="current-password" required></label>
-      <label class="check"><input id="showPassword" type="checkbox"> Show password</label>
-      <label class="check"><input id="remember" type="checkbox"> Remember this device</label>
-      <button class="primary" type="submit">Sign in</button>
-      <p id="loginError" class="error" role="alert"></p>
-    </form>
-    <p class="tiny">Use the administrator login you created in Phase 1.</p>
+    <div id="firstSetup" class="hidden">
+      <h2 class="setup-title">Create administrator account</h2>
+      <p class="muted setup-copy">This is the first login for this published FarmPro website. Create a new username and password to secure it.</p>
+      <form id="setupForm">
+        <label>Administrator username<input id="setupUsername" autocomplete="username" minlength="3" maxlength="40" required></label>
+        <label>Create password<input id="setupPassword" type="password" autocomplete="new-password" minlength="8" required></label>
+        <label>Confirm password<input id="setupConfirm" type="password" autocomplete="new-password" minlength="8" required></label>
+        <label class="check"><input id="setupShowPassword" type="checkbox"> Show passwords</label>
+        <button class="primary" type="submit">Create administrator account</button>
+        <p id="setupError" class="error" role="alert"></p>
+      </form>
+      <p class="tiny">Use a new, unique password. This account is stored on this device/browser for this website.</p>
+    </div>
+    <div id="existingLogin">
+      <form id="loginForm">
+        <label>Username<input id="username" autocomplete="username" required></label>
+        <label>Password<input id="password" type="password" autocomplete="current-password" required></label>
+        <label class="check"><input id="showPassword" type="checkbox"> Show password</label>
+        <label class="check"><input id="remember" type="checkbox"> Remember this device</label>
+        <button class="primary" type="submit">Sign in</button>
+        <p id="loginError" class="error" role="alert"></p>
+      </form>
+      <p class="tiny">Sign in with your FarmPro administrator account.</p>
+    </div>
   </section>
 </div>
 <div id="app" class="app hidden">
@@ -43,5 +58,5 @@
     <footer>FarmPro Manager <span>•</span> Installable edition <span>•</span> Records stay on this device</footer>
   </main>
 </div>
-<script src="app.js?v=phase9-egg-production1"></script>
+<script src="app.js?v=phase9-first-admin-fix2"></script>
 </body></html>
